@@ -23,7 +23,7 @@ function Post(form) {
 
         console.log("Dados do formulário:", data);
 
-    alert(`Obrigado, ${data.nome}! Sua mensagem de ${data.tipo} foi enviada com sucesso.`);
+    alert(`Obrigado, ${data.nome}! Sua mensagem de ${data.tipo}foi enviada com sucesso.`);
 
     form.reset();
 
